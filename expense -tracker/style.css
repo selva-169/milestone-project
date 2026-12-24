@@ -1,0 +1,210 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f5;
+    color: #333;
+}
+
+header {
+    background: #287a60;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header p {
+    font-size: 14px;
+}
+
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.summary {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.card, .box {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px #ddd;
+    margin-bottom: 22px;
+}
+
+.card {
+    flex: 1;
+    text-align: center;
+}
+
+.card p {
+    color: #287a60;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+h2 {
+    color: #287a60;
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: white;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #287a60;
+}
+
+button {
+    background: #287a60;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 5px;
+    margin: 12px 5px 0 0;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e604a;
+}
+
+#error {
+    color: red;
+    margin-top: 8px;
+}
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 5px;
+    border-bottom: 1px solid #ddd;
+}
+
+.transaction small {
+    color: #777;
+}
+
+.income {
+    color: green;
+    font-weight: bold;
+}
+
+.expense {
+    color: red;
+    font-weight: bold;
+}
+
+.delete {
+    background: #d9534f;
+}
+
+.empty {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+}
+
+.chart-row {
+    margin: 15px 0;
+}
+
+.chart-bar {
+    height: 12px;
+    background: #e5e5e5;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.chart-fill {
+    height: 12px;
+    background: #287a60;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* Dark mode */
+
+body.dark {
+    background: #202923;
+    color: white;
+}
+
+body.dark .card,
+body.dark .box {
+    background: #303c34;
+}
+
+body.dark input,
+body.dark select {
+    background: #465349;
+    color: white;
+    border-color: #68756d;
+}
+
+body.dark h2 {
+    color: #8ed4b5;
+}
+
+/* Tablet */
+
+@media (max-width: 800px) {
+    main {
+        width: 92%;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .summary {
+        flex-direction: column;
+    }
+
+    header {
+        padding: 18px 4%;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .transaction {
+        flex-wrap: wrap;
+    }
+
+    .box {
+        padding: 16px;
+    }
+}
